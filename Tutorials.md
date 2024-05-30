@@ -25,7 +25,7 @@ More specifically, a `.bnk` file contains a list of items. For the purpose of mo
 - Music sequence container, which is the parent of music segments and music states. Using these child items, it defines a full sound track, including what to play, where to play and how to play;
 - Switch container, which contains a list of ``triggers": it defines some tuples in the form of `(group_id, state_id)`, and link that to a specific music sequence container. If the game code query the Wwise engine with a certain tuple of ids, the audio engine would try to play the audio defined by the corresponding sequence container.
 
-Note that for the same music, it usually have duplicated sequence containers and its children but with basically the same data.
+Note that for the same music, it usually have duplicated sequence containers and children but with basically the same data.
 
 If we want to insert some new music, we would need to edit certain `.bnk` files by
 1. Add a SeqCntr, 2 segments, 2 tracks and 2 states to the file. Each should have a unique UID. The tracks should reference the Wem ID you used in the `.pck` file, and the loop data needs to be edited accordingly;

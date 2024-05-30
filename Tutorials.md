@@ -48,6 +48,8 @@ In gist, the process is as follows:
 
 ## Music Conversion
 
-## Loop and Trigger
+## Loop Data
+
+## Trigger
 
 ## REFramework Script
